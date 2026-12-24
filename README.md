@@ -1,16 +1,48 @@
-## Hi there 👋
+# Tom Barrios Clarke
 
-<!--
-**tombarriosclarke/tombarriosclarke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product designer who ships. I take health tech and AI products from zero to one: research, design system, working build.
 
-Here are some ideas to get you started:
+**Open to:** remote contracts and founding product / design engineer roles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+- **Metaboly** - adherence platform for exercise physiologists and patients, used by clinic networks across Australia
+- **Acorda Labs** - co-founder; brand, design system, site and demo
+- **Stashrun** - founding lead designer, gamified philanthropy
+
+## TBC Studio
+
+A one-person studio. Apps shipped end to end: idea, brand, code, store. [tbcstud.io](https://tbcstud.io)
+
+- **Gliding** - day planner built for ADHD
+- **Scope** - planning workspace for AI teams ([getscope.team](https://getscope.team))
+- **Scribe** - whiteboard for Scope
+- **Fog** - daily history and geography expedition ([fogthe.world](https://fogthe.world))
+- **Lockin** - free daily pub quiz ([lockin.pub](https://lockin.pub))
+- **Lengwatch** - watch with two subtitle languages at once, for language learners
+- **Beam** ([beam4mac.com](https://beam4mac.com))
+- **Glint** ([getglint.click](https://getglint.click))
+- **Daylight**
+- **Caliskill**
+
+## Games
+
+Nine browser games at [arcade.tbc.land](https://arcade.tbc.land):
+
+- [Swish Fish](https://arcade.tbc.land/swish-fish) - swipe across a pond to merge matching fish
+- [Moonshot Cow](https://arcade.tbc.land/moonshot) - fling a cow toward the moon
+- [Sparkies](https://arcade.tbc.land/sparkies) - tap the sky to chain fireworks
+- [Eshay Runner](https://arcade.tbc.land/eshay) - run the rooftops of the last train west
+- [Splitwave](https://arcade.tbc.land/splitwave) - split shapes, every hit plays a note
+- [Flyway](https://arcade.tbc.land/flyway) - glide as Australian birds racing a storm
+- [Bin Chicken Defence](https://arcade.tbc.land/bin-chicken) - keep the ibises out of the wheelie bins
+- [Swoopy Season](https://arcade.tbc.land/swoop) - ride to school in magpie season
+- [Ute Beaut](https://arcade.tbc.land/ute) - two pedals, a dog in the tray, one tank of fuel
+
+## Stack
+
+Figma, React / Next.js, Swift, Supabase, Vercel, Claude Code
+
+## Contact
+
+[Portfolio](https://tbc.click) | [Studio](https://tbcstud.io) | [X](https://x.com/its_TBC) | tombarriosclarke@gmail.com
