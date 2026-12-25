@@ -20,10 +20,10 @@ A one-person studio. Apps shipped end to end: idea, brand, code, store. [tbcstud
 - **Fog** - daily history and geography expedition ([fogthe.world](https://fogthe.world))
 - **Lockin** - free daily pub quiz ([lockin.pub](https://lockin.pub))
 - **Lengwatch** - watch with two subtitle languages at once, for language learners
-- **Beam** ([beam4mac.com](https://beam4mac.com))
-- **Glint** ([getglint.click](https://getglint.click))
-- **Daylight**
-- **Caliskill**
+- **Beam** - a fast, quiet launcher for Mac ([beam4mac.com](https://beam4mac.com))
+- **Glint** - private screenshots for Mac, with no network access at all ([getglint.click](https://getglint.click))
+- **Daylight** - find the meeting hours that work across time zones ([daylight.day](https://daylight.day))
+- **Caliskill** - an RPG skill tree for calisthenics ([caliskill.com](https://caliskill.com))
 
 ## Games
 
